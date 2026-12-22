@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sekaik.github.io/sekai-deck/sitemap.xml
